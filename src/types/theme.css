@@ -1,0 +1,98 @@
+/* QUADLY light theme.
+   Dark is the default (your pages already look like that).
+   Everything below only applies when <html data-theme="light">.
+
+   Import this ONCE in main.tsx, AFTER your other css imports:
+     import './theme.css'
+*/
+
+:root {
+  color-scheme: dark;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+/* Page backgrounds + text */
+[data-theme='light'] body {
+  background: #fbf8f0;
+  color: #1c1608;
+}
+
+/* Pages I built: Dashboard (qd-), Passport (qp-), Cadence (qc-) */
+[data-theme='light'] .qd-page,
+[data-theme='light'] .qp-page,
+[data-theme='light'] .qc-page {
+  --qd-black: #fbf8f0;
+  --black: #fbf8f0;
+  --qd-text: #1c1608;
+  --text: #1c1608;
+  --qd-gold: #a67c00;
+  --gold: #a67c00;
+  --qd-gold-light: #7a5a00;
+  --gold-light: #7a5a00;
+  --qd-gold-dark: #5c4300;
+  --gold-dark: #5c4300;
+  background: #fbf8f0;
+  color: #1c1608;
+}
+
+/* Cards and panels (these had fixed dark backgrounds) */
+[data-theme='light'] .qd-card,
+[data-theme='light'] .qp-card,
+[data-theme='light'] .qc-card,
+[data-theme='light'] .qc-legend,
+[data-theme='light'] .qp-modal {
+  background: #fffdf6;
+  box-shadow: 0 8px 30px rgba(166, 124, 0, 0.12);
+}
+[data-theme='light'] .qd-map {
+  background: #f3ecd6;
+}
+
+/* Small muted labels: darker gold so they stay readable on white */
+[data-theme='light'] .qd-eyebrow,
+[data-theme='light'] .qp-field dt,
+[data-theme='light'] .qc-dow,
+[data-theme='light'] .qp-modal p {
+  color: #7a5a00;
+}
+[data-theme='light'] .qc-off {
+  color: #7a5a00;
+}
+
+/* Text on gold fills must stay dark */
+[data-theme='light'] .qd-ai,
+[data-theme='light'] .qd-map-chip,
+[data-theme='light'] .qd-pill:hover,
+[data-theme='light'] .qp-btn:hover,
+[data-theme='light'] .qc-nav:hover {
+  color: #fffdf6;
+}
+[data-theme='light'] .qd-ai {
+  color: #fffdf6;
+}
+
+/* ------------------------------------------------------------------
+   FOR YOUR OTHER PAGES (Attendance, Fee, Vault, Huddle, Login, Register,
+   the campus-world dashboard): hard-coded colors like #0a0a0a or #d4af37
+   won't change on their own. Best fix: use these variables in their CSS.
+   ------------------------------------------------------------------ */
+:root {
+  --bg: #0a0a0a;
+  --surface: #121008;
+  --text-main: #f4ecd6;
+  --text-muted: #b8963a;
+  --accent: #d4af37;
+  --accent-strong: #f6e3a1;
+  --border: rgba(212, 175, 55, 0.5);
+}
+:root[data-theme='light'] {
+  --bg: #fbf8f0;
+  --surface: #fffdf6;
+  --text-main: #1c1608;
+  --text-muted: #7a5a00;
+  --accent: #a67c00;
+  --accent-strong: #7a5a00;
+  --border: rgba(166, 124, 0, 0.5);
+}

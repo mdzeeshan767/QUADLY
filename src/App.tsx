@@ -1,8 +1,8 @@
-
 import Timetable from './pages/Timetable'
 import Assignments from './pages/Assignments'
 import Notices from './pages/Notices'
 import ScrollToTop from './components/ScrollToTop'
+import ThemeToggle from './components/ThemeToggle'
 import Passport from './pages/Passport'
 import Cadence from './pages/Cadence'
 import Attendance from './pages/Attendance'
@@ -11,7 +11,6 @@ import Vault from './pages/Vault'
 import Huddle from './pages/Huddle'
 
 import {
-  
   Routes,
   Route,
   Link,
@@ -23,8 +22,6 @@ import './App.css'
 import Register from './pages/Register'
 import Login from './pages/Login'
 import Dashboard from './pages/Dashboard'
-
-
 
 function Home() {
   return (
@@ -78,29 +75,29 @@ function App() {
   return (
     <>
       <ScrollToTop />
+      <ThemeToggle />
 
-      
-<Routes>
-  <Route path="/" element={<Home />} />
-  <Route path="/attendance" element={<Attendance />} />
-<Route path="/fees" element={<FeeStructure />} />
-<Route path="/vault" element={<Vault />} />
-<Route path="/huddle" element={<Huddle />} />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/dashboard" element={<Dashboard />} />
 
-  <Route path="/register" element={<Register />} />
-  <Route path="/login" element={<Login />} />
-  <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/passport" element={<Passport />} />
+        <Route path="/cadence" element={<Cadence />} />
+        <Route path="/vault" element={<Vault />} />
+        <Route path="/huddle" element={<Huddle />} />
 
-  <Route path="/passport" element={<Passport />} />
-  <Route path="/cadence" element={<Cadence />} />
+        <Route path="/attendance" element={<Attendance />} />
+        <Route path="/fees" element={<FeeStructure />} />
+        <Route path="/fee-structure" element={<FeeStructure />} />
 
-  <Route path="/timetable" element={<Timetable />} />
-  <Route path="/assignments" element={<Assignments />} />
-  <Route path="/notices" element={<Notices />} />
+        <Route path="/timetable" element={<Timetable />} />
+        <Route path="/assignments" element={<Assignments />} />
+        <Route path="/notices" element={<Notices />} />
 
-  <Route path="*" element={<Navigate to="/" replace />} />
-</Routes>
-
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
     </>
   )
 }

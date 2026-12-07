@@ -1,0 +1,39 @@
+
+.theme-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 100;
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #d4af37;
+  border-radius: 50%;
+  background: #0a0a0a;
+  color: #d4af37;
+  cursor: pointer;
+  box-shadow: 0 6px 24px rgba(212, 175, 55, 0.25);
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus-visible {
+  background: #d4af37;
+  color: #0a0a0a;
+  transform: translateY(-2px);
+}
+
+[data-theme='light'] .theme-toggle {
+  background: #fffdf6;
+  border-color: #a67c00;
+  color: #a67c00;
+  box-shadow: 0 6px 24px rgba(166, 124, 0, 0.25);
+}
+
+[data-theme='light'] .theme-toggle:hover,
+[data-theme='light'] .theme-toggle:focus-visible {
+  background: #a67c00;
+  color: #fffdf6;
+}
